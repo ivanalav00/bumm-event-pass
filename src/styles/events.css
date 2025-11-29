@@ -1,7 +1,10 @@
 .events-section {
-  padding: 60px 40px;
+  padding: 120px 0;
   background: #0b0a0d;
   color: white;
+  display: flex;
+  justify-content: center;
+  text-align: left;
 }
 
 .events-section h2 {
@@ -9,17 +12,35 @@
   margin-bottom: 20px;
 }
 
+
 .events-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 25px;
+  width: 100%;
+  max-width: 1200px; 
+  margin-top: 30px; 
+  justify-items: center;
 }
 
-/* Events Page */
+.event-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  width: 100%; 
+  max-width: 260px; 
+}
+
 .events-page {
-  padding: 60px 40px;
+  padding: 120px 0;
   background: #0b0a0d;
   color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
 }
 
 .events-page h1 {
@@ -27,7 +48,6 @@
   margin-bottom: 20px;
 }
 
-/* Filters */
 .filters {
   display: flex;
   gap: 15px;

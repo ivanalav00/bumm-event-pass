@@ -24,7 +24,7 @@ const events: EventItem[] = [
     id: 2,
     title: "Tech Future Expo 2025",
     category: "conference",
-    date: "2025-03-10",
+    date: "2025-12-01",
     location: "San Francisco, USA",
     description:
       "A gathering of innovators discussing AI, robotics, and software breakthroughs.",
