@@ -1,0 +1,53 @@
+.events-section {
+  padding: 60px 40px;
+  background: #0b0a0d;
+  color: white;
+}
+
+.events-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Events Page */
+.events-page {
+  padding: 60px 40px;
+  background: #0b0a0d;
+  color: white;
+}
+
+.events-page h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  font-size: 1rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.filters input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.filters input[type="date"] {
+  color-scheme: dark;
+}
